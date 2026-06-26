@@ -1,0 +1,4 @@
+source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
+EventCode=3
+| table _time host User Image DestinationIp DestinationHostname DestinationPort Protocol
+| sort - _time

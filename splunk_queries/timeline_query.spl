@@ -1,0 +1,4 @@
+source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
+(EventCode=1 OR EventCode=3 OR EventCode=13)
+| table _time host User EventCode Image ParentImage CommandLine DestinationIp DestinationPort TargetObject
+| sort _time

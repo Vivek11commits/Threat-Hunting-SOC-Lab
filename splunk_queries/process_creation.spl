@@ -1,0 +1,4 @@
+source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
+EventCode=1
+| table _time host User Image ParentImage CommandLine ProcessGuid ProcessId
+| sort - _time

@@ -1,0 +1,10 @@
+*.log
+*.tmp
+*.bak
+*.cache
+*.swp
+.vscode/
+.idea/
+node_modules/
+Thumbs.db
+.DS_Store

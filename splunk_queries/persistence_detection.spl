@@ -1,0 +1,5 @@
+source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
+EventCode=13
+(TargetObject="*\\Run\\*" OR TargetObject="*\\RunOnce\\*")
+| table _time host User TargetObject Details
+| sort - _time
